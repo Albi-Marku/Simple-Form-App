@@ -1,0 +1,14 @@
+C:\Users\albi.marku\Desktop\SimpleFormsApp\bin\Debug\net9.0-windows\SimpleFormsApp.exe
+C:\Users\albi.marku\Desktop\SimpleFormsApp\bin\Debug\net9.0-windows\SimpleFormsApp.deps.json
+C:\Users\albi.marku\Desktop\SimpleFormsApp\bin\Debug\net9.0-windows\SimpleFormsApp.runtimeconfig.json
+C:\Users\albi.marku\Desktop\SimpleFormsApp\bin\Debug\net9.0-windows\SimpleFormsApp.dll
+C:\Users\albi.marku\Desktop\SimpleFormsApp\bin\Debug\net9.0-windows\SimpleFormsApp.pdb
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\SimpleFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\SimpleFormsApp.AssemblyInfoInputs.cache
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\SimpleFormsApp.AssemblyInfo.cs
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\SimpleFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\SimpleFormsApp.dll
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\refint\SimpleFormsApp.dll
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\SimpleFormsApp.pdb
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\SimpleFormsApp.genruntimeconfig.cache
+C:\Users\albi.marku\Desktop\SimpleFormsApp\obj\Debug\net9.0-windows\ref\SimpleFormsApp.dll
